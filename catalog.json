@@ -1,0 +1,103 @@
+{
+  "page_size": 50,
+  "days": [
+    {
+      "day": "2027-01-01",
+      "subjects": [
+        {
+          "subject": "Computation and Language",
+          "paper_count": 200,
+          "pages": [
+            {
+              "url": "data/2027-01-01/computation-and-language-1.json"
+            },
+            {
+              "url": "data/2027-01-01/computation-and-language-2.json"
+            },
+            {
+              "url": "data/2027-01-01/computation-and-language-3.json"
+            },
+            {
+              "url": "data/2027-01-01/computation-and-language-4.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-31",
+      "subjects": [
+        {
+          "subject": "Computation and Language",
+          "paper_count": 216,
+          "pages": [
+            {
+              "url": "data/2026-12-31/computation-and-language-1.json"
+            },
+            {
+              "url": "data/2026-12-31/computation-and-language-2.json"
+            },
+            {
+              "url": "data/2026-12-31/computation-and-language-3.json"
+            },
+            {
+              "url": "data/2026-12-31/computation-and-language-4.json"
+            },
+            {
+              "url": "data/2026-12-31/computation-and-language-5.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-30",
+      "subjects": [
+        {
+          "subject": "Computation and Language",
+          "paper_count": 179,
+          "pages": [
+            {
+              "url": "data/2026-12-30/computation-and-language-1.json"
+            },
+            {
+              "url": "data/2026-12-30/computation-and-language-2.json"
+            },
+            {
+              "url": "data/2026-12-30/computation-and-language-3.json"
+            },
+            {
+              "url": "data/2026-12-30/computation-and-language-4.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-29",
+      "subjects": [
+        {
+          "subject": "Computation and Language",
+          "paper_count": 236,
+          "pages": [
+            {
+              "url": "data/2026-12-29/computation-and-language-1.json"
+            },
+            {
+              "url": "data/2026-12-29/computation-and-language-2.json"
+            },
+            {
+              "url": "data/2026-12-29/computation-and-language-3.json"
+            },
+            {
+              "url": "data/2026-12-29/computation-and-language-4.json"
+            },
+            {
+              "url": "data/2026-12-29/computation-and-language-5.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
